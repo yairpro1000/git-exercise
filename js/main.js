@@ -4,8 +4,11 @@ const INCREASE_BY_PIX = 50
 
 function onBallClick(elBall) {
     const curDiameter = elBall.offsetWidth
-    const newDiameter = curDiameter + INCREASE_BY_PIX
+    var newDiameter = curDiameter + INCREASE_BY_PIX
+
+    if (newDiameter > 400) newDiameter = 100
+    
     elBall.style.width = newDiameter + 'px'
     elBall.style.height = newDiameter + 'px'
-    elBall.innerText = newDiameter
+    elBall.querySelector('h2').innerText = newDiameter
 }
