@@ -21,6 +21,5 @@ h1 {
     background-color: blueviolet;
     font-size: 22px;
     font-weight: 800;
+    transition: 1s;
 }
-
-div h2 {}
